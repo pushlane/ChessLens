@@ -1,0 +1,26 @@
+# ChessLens ART Baseline Profile
+# Pre-compiles cold startup, 120 FPS Compose board rendering, Stockfish/ONNX analysis,
+# Room WAL queries, and background Foreground Service batch analysis hot paths.
+
+HSPLcom/example/MainActivity;->**(**)**
+HSPLcom/example/di/AppContainer;->**(**)**
+HSPLcom/example/data/local/AppDatabase;->**(**)**
+HSPLcom/example/data/repository/GameRepository;->**(**)**
+HSPLcom/example/core/chess/ChessRulesEngine;->**(**)**
+HSPLcom/example/core/chess/BoardState;->**(**)**
+HSPLcom/example/core/chess/GameAnalysisSerializer;->**(**)**
+HSPLcom/example/core/engine/NativeStockfishEngine;->**(**)**
+HSPLcom/example/core/engine/UnifiedChessEngine;->**(**)**
+HSPLcom/example/core/engine/FastGameAnalyzer;->**(**)**
+HSPLcom/example/core/engine/OnnxChessEngine;->**(**)**
+HSPLcom/example/core/engine/MultiGameAnalysisPool;->**(**)**
+HSPLcom/example/core/engine/ThermalEngineGovernor;->**(**)**
+HSPLcom/example/core/engine/AdaptiveBudgetAllocator;->**(**)**
+HSPLcom/example/service/BatchAnalysisService;->**(**)**
+HSPLcom/example/ui/components/ChessBoardViewKt;->**(**)**
+HSPLcom/example/ui/components/ChessPiecesKt;->**(**)**
+HSPLcom/example/ui/components/EvalBarAndChartKt;->**(**)**
+HSPLcom/example/ui/viewmodel/AppViewModel;->**(**)**
+HSPLcom/example/ui/viewmodel/BatchAnalysisController;->**(**)**
+HSPLcom/example/core/report/MistakeReportDataBuilder;->**(**)**
+HSPLcom/example/core/report/MistakeProfilePdfGenerator;->**(**)**

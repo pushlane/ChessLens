@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">ChessLens</string>
+
+    <!-- Navigation -->
+    <string name="nav_games">Maçlar</string>
+    <string name="nav_analysis">Analiz</string>
+    <string name="nav_profile">Gelişim</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <!-- Auth / Welcome -->
+    <string name="auth_title">ChessLens</string>
+    <string name="auth_subtitle">Derin hata analizi, kişisel hata profili ve yerel satranç motorlarıyla oyununu geliştir.</string>
+    <string name="auth_lichess_button">Lichess ile Giriş Yap</string>
+    <string name="auth_lookup_title">veya herkese açık kullanıcı adıyla incele</string>
+    <string name="auth_lookup_hint">Lichess kullanıcı adı</string>
+    <string name="auth_lookup_action">Maçları Getir</string>
+    <string name="auth_quick_pgn">PGN / FEN ile Hemen Analiz Et</string>
+    <string name="auth_pkce_note">Güvenli OAuth2 PKCE ile bağlanır. Şifreniz uygulamada saklanmaz.</string>
+
+    <!-- Games -->
+    <string name="games_title">Maçlarım</string>
+    <string name="games_import">İçe Aktar</string>
+    <string name="games_refresh">Yenile</string>
+    <string name="games_empty_title">Henüz maç yok</string>
+    <string name="games_empty_body">Lichess hesabınızla giriş yapabilir, bir kullanıcı adı arayabilir veya PGN/FEN yapıştırabilirsiniz.</string>
+    <string name="games_search_hint">Rakip veya açılış ara…</string>
+
+    <!-- Analysis -->
+    <string name="tab_engine">Motor</string>
+    <string name="tab_opening">Açılış</string>
+    <string name="tab_summary">Özet</string>
+
+    <!-- Board controls -->
+    <string name="cd_first_move">Başlangıca git</string>
+    <string name="cd_prev_move">Önceki hamle</string>
+    <string name="cd_next_move">Sonraki hamle</string>
+    <string name="cd_last_move">Son hamleye git</string>
+    <string name="cd_flip_board">Tahtayı çevir</string>
+    <string name="cd_play_pause">Oynat veya durdur</string>
+    <string name="cd_chess_board">Etkileşimli satranç tahtası</string>
+
+    <!-- Profile & Puzzles -->
+    <string name="profile_title">Hata Profili ve Bulmacalar</string>
+    <string name="profile_tab_stats">Hata Profili</string>
+    <string name="profile_tab_puzzles">Bulmacalarım</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ayarlar</string>
+</resources>
